@@ -2,6 +2,8 @@
 
 [Apache Guacamole](https://guacamole.apache.org/) — удалённые рабочие столы (RDP, VNC, SSH) прямо в браузере, без клиентов. Два узла, вход через Keycloak, разворачивается и обновляется одним плейбуком.
 
+**Каналы Nagaev Project** · [MAX](https://max.ru/channel_nagaevproject) · [Telegram](https://t.me/nagaevproject)
+
 - Guacamole на двух узлах, оба активны: подключения, пользователи и история — во внешней MySQL/MariaDB
 - Вход через Keycloak (OpenID Connect), права — по ролям из токена
 - Запись сеансов с просмотром в интерфейсе, папка «диска» для обмена файлами в RDP
